@@ -2,7 +2,7 @@ from langchain_openai import ChatOpenAI
 from langgraph.prebuilt import create_react_agent
 
 from web_search_agent.models import AgentState
-from web_search_agent.tools import serper_search
+from web_search_agent.tools import web_search
 
 llm = ChatOpenAI(model="gpt-4.1-nano", temperature=0.7)
 
@@ -22,6 +22,6 @@ def search_agent(state: AgentState) -> AgentState:
         dict: Updated state with the generated answer.
     """
 
-    agent = create_react_agent(llm, tools=[serper_search])
+    agent = create_react_agent(llm, tools=[web_search])
     result = agent.invoke({"messages": state["query"]})
     return {"answer": result["messages"][-1].content}

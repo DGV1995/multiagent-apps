@@ -5,7 +5,7 @@ openai = OpenAI()
 
 
 @tool
-def serper_search(query: str):
+def web_search(query: str):
     """
     This tool performs a real-time web search.
 

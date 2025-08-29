@@ -13,7 +13,32 @@
             "envFile": "${workspaceFolder}/.env",
             "env": {
                 "PYTHONPATH": "${workspaceFolder}"
-            }
+            },
+            "justMyCode": false
+        },
+        {
+            "name": "Python: Multi-Agent App",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "multiagent_app/main.py",
+            "console": "integratedTerminal",
+            "envFile": "${workspaceFolder}/.env",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }, 
+            "justMyCode": false
+        },
+        {
+            "name": "Python: Market Analyst App",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "market_analyst/main.py",
+            "console": "integratedTerminal",
+            "envFile": "${workspaceFolder}/.env",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }, 
+            "justMyCode": false
         }
     ]
 }
